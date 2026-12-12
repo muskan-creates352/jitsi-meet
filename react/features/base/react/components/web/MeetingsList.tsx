@@ -228,6 +228,8 @@ class MeetingsList extends Component<IProps> {
                 className = { rootClassName }
                 key = { index }
                 onClick = { onPress }
+                onKeyPress = { onKeyPress }
+                role = 'button'
                 tabIndex = { 0 }>
                 <Container className = 'right-column'>
                     <Text
